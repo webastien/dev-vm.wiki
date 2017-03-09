@@ -19,3 +19,5 @@ To override the default configuration, replicate the *default* folder structure 
 * All files from *configuration/yours/settings* will be merge with the default configuration.
 * All files from *configuration/yours/templates* will replace the default templates.
 * All files from *configuration/yours/starters* will replace the default starters, and others YAML files not existing in *configuration/default/starters* will be detected as new starters.
+
+You can also put a customised *playbook.yml* in *yours* folder: It will be played instead of the default one.
