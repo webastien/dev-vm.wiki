@@ -28,4 +28,5 @@ You can also put in **yours** folder:
 You can put a folder with the same name than your starter in **configuration/yours/starters** to place resources you need (images, scripts, dumps, ...). In your **`starter-name`.yml**, you can retrieve them in the *configuration.starters* dict with the key `starter-name` as filepath (example below).
 
 Considering you have an image called "img.png" in the starter "my-starter", you can use:
+
 `{{ configuration.starters['my-starter'] }}/img.png`
